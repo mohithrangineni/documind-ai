@@ -1,0 +1,28 @@
+# DocuMind AI — core dependencies (Python 3.11+)
+# Heavy ML packages (torch, sentence-transformers, chromadb) are included
+# so a full install works, but the code falls back to offline
+# hash embeddings + in-memory store when they are absent, so tests and
+# the evaluation script run without downloading models.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+python-multipart>=0.0.9
+python-dotenv>=1.0
+httpx>=0.27
+streamlit>=1.33
+PyMuPDF>=1.24
+langchain>=0.2
+langchain-core>=0.2
+langchain-community>=0.2
+langchain-huggingface>=0.0.4
+langchain-chroma>=0.1
+langchain-openai>=0.1
+chromadb>=0.5
+sentence-transformers>=2.7
+rank-bm25>=0.2.2
+openai>=1.30
+
+# Dev / evaluation
+pytest>=8.0
+ruff>=0.4
+reportlab>=4.1
