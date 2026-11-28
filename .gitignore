@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+chroma_db/
+chroma_db_eval/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+data/chat_history.json
+evaluation/results.json
